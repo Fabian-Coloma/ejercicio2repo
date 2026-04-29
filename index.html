@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>REGISTRO DE NUEVO VISITANTE</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="registration-container">
+      <header class="form-header">
+        <h1>REGISTRO DE NUEVO VISITANTE</h1>
+        <p>Guía para el Registro de Ministración y Cuidado Pastoral en la Estaca.</p>
+      </header>
+
+      <form class="visit-form">
+        <div class="form-grid">
+          <section class="form-section member-info">
+            <div class="section-title">
+              <i class="icon-user"></i>
+              <span>INFORMACION DE MIEMBRO</span>
+            </div>
+
+            <div class="input-group">
+              <label for="full-name">NOMBRE COMPLETO</label>
+              <input
+                type="text"
+                id="full-name"
+                placeholder="Ingrese el nombre completo"
+              />
+            </div>
+
+            <div class="input-group">
+              <label for="address">DIRECCION</label>
+              <div class="input-with-icon">
+                <i class="icon-map"></i>
+                <input
+                  type="text"
+                  id="address"
+                  placeholder="Calle, Ciudad, Código Postal"
+                />
+              </div>
+            </div>
+
+            <div class="input-group">
+              <label for="phone">NÚMERO DE TELÉFONO</label>
+              <div class="input-with-icon">
+                <i class="icon-phone"></i>
+                <input type="tel" id="phone" placeholder="+51 000 000 000" />
+              </div>
+            </div>
+          </section>
+
+          <section class="form-section logistics">
+            <div class="section-title">
+              <i class="icon-clock"></i>
+              <span>LOGISTICA</span>
+            </div>
+
+            <div class="row">
+              <div class="input-group">
+                <label for="date">FECHA</label>
+                <input type="date" id="date" />
+              </div>
+              <div class="input-group">
+                <label for="time">HORA</label>
+                <input type="time" id="time" />
+              </div>
+            </div>
+
+            <div class="input-group">
+              <label for="status">ESTADO DE LA VISITA</label>
+              <select id="status">
+                <option value="completed">COMPLETO</option>
+                <option value="pending">PENDIENTE</option>
+              </select>
+            </div>
+
+            <div class="input-group">
+              <label for="registrar">NOMBRE DEL REGISTRADOR</label>
+              <input
+                type="text"
+                id="registrar"
+                placeholder="Ingrese el nombre completo del registrador"
+              />
+            </div>
+          </section>
+
+          <section class="form-section visit-details">
+            <div class="section-title">
+              <i class="icon-file"></i>
+              <span>DETALLES DE LA VISITA</span>
+            </div>
+
+            <div class="input-group">
+              <label for="comments">COMENTARIOS Y OBSERVACIONES</label>
+              <textarea
+                id="comments"
+                placeholder="Describa el contexto de la visita, las necesidades identificadas o los mensajes espirituales compartidos..."
+              ></textarea>
+            </div>
+          </section>
+
+        
+            <button type="submit" class="btn-save">
+              <i class="icon-save"></i> Guardar Registro
+            </button>
+
+            <p class="disclaimer">
+              * La información registrada se utiliza únicamente para el apoyo congregacional interno..
+            </p>
+          </section>
+        </div>
+      </form>
+    </main>
+  </body>
+</html>
